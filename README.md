@@ -1,5 +1,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1073%2Fpnas.2010588118-lightgrey.svg?style=for-the-badge)][doi]
 
+[doi]: https://doi.org/10.1073/pnas.2010588118
+
 # Zarulli, Kashnitsky & Vaupel (2021), "Death rates at specific life stages mold the sex gap in life expectancy"
 
 ![](/out/main-one.png)
